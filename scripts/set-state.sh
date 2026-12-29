@@ -1,5 +1,5 @@
 #!/bin/sh
-# Syncs the LIFT prompt-bar mascot with live Antigravity agent lifecycle events.
+# Syncs the TARS/LIFT prompt-bar mascot with live Antigravity agent lifecycle events.
 
 MODE="${1:-}"
 FLAT=""
@@ -27,14 +27,38 @@ case "$MODE" in
     OUT='{"decision":"allow"}'
     TOOL_NAME="$(printf '%s' "$FLAT" | sed -n 's/.*"toolCall"[[:space:]]*:[[:space:]]*{[^}]*"name"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' | head -n 1)"
     case "$TOOL_NAME" in
+      *subagent*|*send_message*|*swarm*|*workflow*)
+        STATE="swarm"
+        ;;
       *edit*|*write*|*replace*|*patch*|*notebook*|*cell*)
         STATE="coding"
         ;;
       *command*|*shell*|*bash*|*exec*|*terminal*)
-        STATE="terminal"
+        CMD_LINE="$(extract_field CommandLine)"
+        [ -z "$CMD_LINE" ] && CMD_LINE="$(extract_field command)"
+        case "$CMD_LINE" in
+          *pytest*|*vitest*|*jest*|*mocha*|*"npm test"*|*"pnpm test"*|*"yarn test"*|*"cargo test"*|*"go test"*|*"unittest"*|*"test_"*|*"--test"*)
+            STATE="testing"
+            ;;
+          *"git "*|git\ *|*"gh "*|gh\ *)
+            STATE="git"
+            ;;
+          *)
+            STATE="terminal"
+            ;;
+        esac
         ;;
-      *subagent*|*send_message*|*swarm*|*workflow*)
-        STATE="swarm"
+      *search_web*|*search_marketplace*|*web_fetch*|*browser*)
+        STATE="searching"
+        ;;
+      *read*|*view*|*list_*|*grep*|*find*|*inspect*)
+        STATE="reading"
+        ;;
+      *update_steps*|*update_focus*|*ask_question*|*schedule*|*plan*)
+        STATE="planning"
+        ;;
+      *generate_image*|*generate_video*|*generate_3d*|*creative_*|*canva*|*blender*|*invideo*|*kling*|*image*)
+        STATE="creating"
         ;;
       *)
         STATE="thinking"

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -26 864 864" preserveAspectRatio="xMaxYMax meet" shape-rendering="crispEdges">
+  <style>
+    .lift-bob     { animation: liftBob 2.2s steps(2, end) infinite; }
+    .lift-seams   { animation: seamBlink 2.4s ease-in-out infinite; }
+    .lift-eye-blk { animation: eyeBlink 4.8s steps(1, end) infinite; transform-origin: 696px 709px; }
+    @keyframes liftBob   { 0% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
+    @keyframes seamBlink { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+    @keyframes eyeBlink  { 0%, 88%, 95%, 100% { transform: scaleY(1); } 90%, 93% { transform: scaleY(0.2); } }
+
+    .lift-arm-l { animation: armTap 0.4s steps(2, end) infinite; }
+    .lift-arm-r { animation: armTap 0.4s steps(2, end) 0.2s infinite; }
+    .paint-1 { animation: pxPop 2.4s steps(1, end) 0.0s infinite; }
+    .paint-2 { animation: pxPop 2.4s steps(1, end) 0.45s infinite; }
+    .paint-3 { animation: pxPop 2.4s steps(1, end) 0.90s infinite; }
+    .paint-4 { animation: pxPop 2.4s steps(1, end) 1.35s infinite; }
+    .magic-sp { animation: sparkTw 0.7s steps(2, end) infinite; }
+    @keyframes armTap  { 0% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
+    @keyframes pxPop   { 0%, 15% { opacity: 0; } 16%, 100% { opacity: 1; } }
+    @keyframes sparkTw { 0% { opacity: 0.35; } 50% { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Pixel Art Easel & Holographic Canvas flush on prompt bar (x=742..800, y=674..738) -->
+  <g>
+    <!-- Easel legs -->
+    <rect x="752" y="718" width="4" height="20" fill="#94A3B8"/>
+    <rect x="786" y="718" width="4" height="20" fill="#94A3B8"/>
+    <rect x="769" y="718" width="4" height="16" fill="#64748B"/>
+    <!-- Canvas Frame -->
+    <rect x="744" y="676" width="54" height="44" fill="#CBD5E1"/>
+    <rect x="748" y="680" width="46" height="36" fill="#080E1C"/>
+    <!-- Pixel Gargantua Painting appearing layer by layer! -->
+    <g class="paint-1">
+      <rect x="762" y="688" width="18" height="18" fill="#818CF8"/>
+      <rect x="765" y="691" width="12" height="12" fill="#050914"/>
+    </g>
+    <g class="paint-2">
+      <rect x="752" y="696" width="38" height="4" fill="#38BDF8"/>
+      <rect x="756" y="694" width="30" height="2" fill="#67E8F9"/>
+    </g>
+    <g class="paint-3">
+      <rect x="764" y="685" width="14" height="3" fill="#FBBF24"/>
+      <rect x="764" y="706" width="14" height="3" fill="#A78BFA"/>
+    </g>
+    <g class="paint-4">
+      <rect x="752" y="684" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="786" y="708" width="3" height="3" fill="#6EE7B7"/>
+    </g>
+    <!-- Floating creative sparkles -->
+    <g class="magic-sp">
+      <rect x="738" y="670" width="2" height="6" fill="#FBBF24"/>
+      <rect x="736" y="672" width="6" height="2" fill="#FBBF24"/>
+      <rect x="798" y="668" width="2" height="6" fill="#67E8F9"/>
+      <rect x="796" y="670" width="6" height="2" fill="#67E8F9"/>
+    </g>
+  </g>
+  <g transform="translate(-14 0)">
+    
+    <g>
+      <rect x="676" y="734" width="20" height="2" fill="#FBBF24"/>
+      <rect x="696" y="734" width="20" height="2" fill="#A78BFA"/>
+      <rect x="682" y="736" width="14" height="2" fill="#CFFAFE"/>
+      <rect x="696" y="736" width="14" height="2" fill="#E0E7FF"/>
+    </g>
+    <g class="lift-bob">
+      <g class="lift-seams">
+        <rect x="680" y="694" width="4" height="34" fill="#FBBF24"/>
+        <rect x="681" y="696" width="2" height="30" fill="#CFFAFE"/>
+        <rect x="695" y="696" width="2" height="32" fill="#FBBF24" opacity="0.7"/>
+        <rect x="708" y="694" width="4" height="34" fill="#A78BFA"/>
+        <rect x="709" y="696" width="2" height="30" fill="#E0E7FF"/>
+      </g>
+      <g class="lift-arm-l">
+        <rect x="670" y="690" width="10" height="42" fill="#1E293B"/>
+        <rect x="670" y="690" width="10" height="3" fill="#334155"/>
+        <rect x="670" y="690" width="2" height="42" fill="#334155" opacity="0.6"/>
+        <rect x="678" y="690" width="2" height="42" fill="#0F172A"/>
+        <rect x="672" y="696" width="6" height="2" fill="#0F172A"/>
+        <rect x="672" y="724" width="6" height="2" fill="#0F172A"/>
+      </g>
+      <rect x="684" y="690" width="11" height="42" fill="#1E293B"/>
+      <rect x="684" y="690" width="11" height="3" fill="#334155"/>
+      <rect x="684" y="690" width="2" height="42" fill="#334155" opacity="0.5"/>
+      <rect x="693" y="690" width="2" height="42" fill="#0F172A"/>
+      <rect x="697" y="690" width="11" height="42" fill="#1E293B"/>
+      <rect x="697" y="690" width="11" height="3" fill="#334155"/>
+      <rect x="697" y="690" width="2" height="42" fill="#334155" opacity="0.5"/>
+      <rect x="706" y="690" width="2" height="42" fill="#0F172A"/>
+      <g class="lift-arm-r">
+        <rect x="712" y="690" width="10" height="42" fill="#1E293B"/>
+        <rect x="712" y="690" width="10" height="3" fill="#334155"/>
+        <rect x="712" y="690" width="2" height="42" fill="#334155" opacity="0.6"/>
+        <rect x="720" y="690" width="2" height="42" fill="#0F172A"/>
+        <rect x="714" y="696" width="6" height="2" fill="#0F172A"/>
+        <rect x="714" y="724" width="6" height="2" fill="#0F172A"/>
+      </g>
+      <rect x="682" y="700" width="28" height="16" fill="#334155"/>
+      <rect x="684" y="702" width="24" height="12" fill="#080E1C"/>
+      
+      <rect x="691" y="705" width="4" height="4" fill="#67E8F9"/>
+      <rect x="702" y="705" width="4" height="4" fill="#67E8F9"/>
+      <rect x="695" y="711" width="5" height="2" fill="#38BDF8" opacity="0.85"/>
+    </g>
+  </g>
+</svg>

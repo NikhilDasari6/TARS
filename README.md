@@ -32,17 +32,23 @@ After installing, open **Antigravity → Settings → Appearance → Preset** (o
 
 ---
 
-## Live Reactive Prompt-Bar Mascot
+## Live Reactive Prompt-Bar Mascot (13 States)
 
-Powered by Antigravity lifecycle hooks (`hooks.json` + `scripts/set-state.sh`), the pixel monolith perched on top of your prompt bar automatically switches states to match the agent's live work:
+Powered by Antigravity lifecycle hooks (`hooks.json` + `scripts/set-state.sh`), the pixel monolith perched flush on top of your prompt bar automatically switches animations to match the agent's live work:
 
-| Agent Activity | Lifecycle Hook | Mascot Behavior |
+| Agent Activity | Trigger | Mascot Animation |
 | :--- | :--- | :--- |
 | New chat / waiting | `SessionStart` | Calm breathing & blinking monolith (`idle.svg`) |
-| Thinking / reading / searching | `PreInvocation` & read tools | Animated pixel `...` thought bubble (`thinking.svg`) |
-| Editing or writing files | `PreToolUse` (`edit*` / `write*`) | Taps pixel keyboard + live code diff monitor (`coding.svg`) |
-| Running commands / tests | `PreToolUse` (`run_command` / shell) | Taps pixel keyboard + `>_` terminal monitor (`terminal.svg`) |
-| Spawning subagents / swarm | `PreToolUse` (`invoke_subagent` / `swarm`) | 3 mini subagent monoliths on laptops + flying pixel packet (`swarm.svg`) |
+| Thinking / reasoning | `PreInvocation` | Animated pixel `...` thought bubble (`thinking.svg`) |
+| Reading / inspecting files | `read_file`, `view_file`, `list_*`, `grep*` | Document page + sweeping cyan laser + magnifying glass (`reading.svg`) |
+| Searching the web / browsing | `search_web`, `web_fetch*`, `browser*` | Satellite radar dish emitting expanding signal waves (`searching.svg`) |
+| Editing or writing code | `edit_file`, `write_file`, `replace*`, notebooks | Pixel keyboard + live code diff monitor (`coding.svg`) |
+| Running shell commands | `run_command` / shell | Pixel keyboard + `>_` terminal monitor (`terminal.svg`) |
+| Git & GitHub actions | `run_command` (`git`, `gh`) | Live Git branch/merge graph + rising push arrow (`git.svg`) |
+| Running test suites | `run_command` (`pytest`, `vitest`, `jest`, `npm test`, etc.) | Bubbling emerald lab beaker + passing test checklist (`testing.svg`) |
+| Planning / tracking steps | `update_steps`, `update_focus`, `ask_question`, `schedule` | Blueprint clipboard checklist + turning pixel gear (`planning.svg`) |
+| Creating media / design | Image, video, 3D, Canva, Blender, Kling tools | Pixel art easel painting a mini Gargantua + sparkles (`creating.svg`) |
+| Spawning subagents / swarm | `invoke_subagent`, `send_message`, `swarm`, `run_workflow` | 3 mini subagent monoliths on laptops + flying pixel packet (`swarm.svg`) |
 | Tool or turn error | `PostToolUse` / `Stop` (`error`) | Rose-red `!!` alert pulse, then settles to idle (`alert.svg`) |
 | Turn complete | `Stop` | Happy emerald `^ ^` + pixel sparkles for 4s, then settles to idle (`celebrate.svg`) |
 
@@ -65,11 +71,17 @@ TARS/
     ├── logo.png                       # Monolith plugin emblem
     ├── gargantua-blue-home.jpg        # 4K Blue Gargantua Home wallpaper
     ├── gargantua-blue-chat.jpg        # Dimmed Blue Gargantua Chat wallpaper
-    └── states/                        # 7 reactive pixel-art mascot SVGs
+    └── states/                        # 13 reactive pixel-art mascot SVGs
         ├── idle.svg
         ├── thinking.svg
+        ├── reading.svg
+        ├── searching.svg
         ├── coding.svg
         ├── terminal.svg
+        ├── git.svg
+        ├── testing.svg
+        ├── planning.svg
+        ├── creating.svg
         ├── swarm.svg
         ├── celebrate.svg
         └── alert.svg
