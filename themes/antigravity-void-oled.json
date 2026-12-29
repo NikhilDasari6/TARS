@@ -1,0 +1,62 @@
+{
+  "id": "antigravity-void-oled",
+  "label": "Antigravity Void OLED",
+  "mode": "dark",
+  "seeds": {
+    "background": "#000000",
+    "foreground": "#E2E8F0",
+    "primary": "#38BDF8",
+    "primaryForeground": "#000000",
+    "codeForeground": "#67E8F9",
+    "sidebar": "#000000",
+    "card": "#060C18",
+    "homeGlow": "#38BDF824",
+    "border": "#38BDF822",
+    "cardBorder": "#38BDF82E",
+    "link": "#38BDF8",
+    "success": "#34D399",
+    "warning": "#FBBF24",
+    "error": "#FB7185",
+    "sidebarStrong": "#050914",
+    "cardStrong": "#0A1426",
+    "borderStrong": "#38BDF842",
+    "cardBorderStrong": "#38BDF85A"
+  },
+  "syntax": {
+    "comment": "#647A99",
+    "punctuation": "#7DD3FC",
+    "property": "#93C5FD",
+    "deleted": "#FB7185",
+    "inserted": "#34D399",
+    "tag": "#38BDF8",
+    "constant": "#C4B5FD",
+    "number": "#C4B5FD",
+    "string": "#6EE7B7",
+    "attrName": "#A5B4FC",
+    "builtin": "#67E8F9",
+    "operator": "#7DD3FC",
+    "variable": "#E2E8F0",
+    "attrValue": "#6EE7B7",
+    "keyword": "#818CF8",
+    "function": "#38BDF8",
+    "className": "#67E8F9",
+    "regex": "#A78BFA"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gargantua-blue-home.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gargantua-blue-chat.jpg",
+      "rendering": "auto",
+      "opacity": 0.55
+    },
+    "chatColumn": {
+      "src": "assets/states/idle.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

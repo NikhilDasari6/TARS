@@ -1,6 +1,3 @@
-node_modules/
-packages/*/dist/
-apps/*/dist/
+*.tmp.*
 .DS_Store
-*.log
-*.tsbuildinfo
+Thumbs.db

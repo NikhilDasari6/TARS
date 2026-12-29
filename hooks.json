@@ -1,0 +1,49 @@
+{
+  "lift-mascot-state": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "sh ./scripts/set-state.sh session_start",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "sh ./scripts/set-state.sh thinking",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./scripts/set-state.sh pre_tool",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./scripts/set-state.sh post_tool",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "sh ./scripts/set-state.sh stop",
+        "timeout": 5
+      }
+    ]
+  }
+}

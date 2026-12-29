@@ -1,51 +1,82 @@
-# Antigravity Mascot — `LIFT` (Zero-G Floating Monolith)
+# TARS — Antigravity Void UI Theme & Live Prompt-Bar Mascot
 
-A complete multi-platform mascot & IDE theme kit for **Antigravity**, inspired by **TARS** (*Interstellar*) and **Clawd** (Claude Code), styled in **Antigravity Void** (obsidian titanium + luminous cyan-indigo plasma) paired with **4K Cosmic Blue Gargantua** wallpapers.
+A one-click installable **Antigravity** UI theme plugin inspired by **TARS** (*Interstellar*) and **Blue Gargantua** — featuring two high-contrast dark presets, matched 4K Blue Gargantua Home & Chat wallpapers, and a **live reactive 8-bit pixel mascot** perched right on your prompt bar that mirrors what Antigravity is doing in real time.
 
-## What's Inside
+## One-Click Install
 
-| Package / Asset | Description |
-| :--- | :--- |
-| `packages/core` | Zero-dependency TypeScript kinematic solver for all 8 states (`idle`, `walk`, `pinwheel`, `zerog`, `thinking`, `working`, `celebrate`, `alert`), 16×5 LED dot-matrix engine, 5 Gargantua/Void themes, TARS humor quips, and dual-style (`pixel` / `monolith`) SVG generator. |
-| `packages/react` | `<AntigravityMascot />` 60fps interactive React SVG component with shortest-angle pose blending, hover magnetic tilt, and click-to-burst zero-G pulse. |
-| `packages/cli` | Clawd-style terminal SDK (`renderMascotBanner`, `createMascotSpinner`) and `ag-mascot` CLI supporting both 20×7 **Clawd Compact** Unicode block art and 34×17 **HD TrueColor Half-Block** kinematic rendering. |
-| `packages/vscode-theme` | Installable **Antigravity IDE / VS Code** extension featuring **Antigravity Void (Blue Gargantua)** & **OLED Event Horizon** themes, matched 16-color terminal palette, and a live **LIFT Mascot** Activity Bar sidebar + status bar companion. |
-| `apps/playground` | Interactive Vite + React studio with 4K Blue & Gold Gargantua backdrops, live Clawd CLI mirror, TARS calibration dials, SVG export, and 1-click `3840×2160` 4K PNG wallpaper composer. |
-| `dist/antigravity-void-gargantua-1.0.0.vsix` | Ready-to-install Antigravity IDE / VS Code theme & mascot extension package. |
-| `exports/` | 16 standalone transparent `.svg` poses (8 Chunky 8-Bit + 8 Hi-Bit Monolith in **Antigravity Void**). |
-| `wallpapers/` | True 4K (`3840×2160` landscape right/left & `2160×3840` portrait) **Blue Gargantua** & **Gold Gargantua** wallpapers. |
-
-## Quick Start
-
+### Linux / macOS
 ```bash
-pnpm install
-pnpm build
-pnpm test
+curl -fsSL https://raw.githubusercontent.com/NikhilDasari6/TARS/main/install.sh | sh
 ```
 
-### Run the Interactive Playground
-```bash
-pnpm dev
+### Windows (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/NikhilDasari6/TARS/main/install.ps1 | iex
 ```
 
-### Run the Clawd-Style CLI
+### Or Direct Git Clone
 ```bash
-# Welcome banner (Antigravity Void default)
-pnpm cli banner
-
-# Interactive keyboard-driven showcase (keys 1-8, m = HD/Compact, t = Theme)
-pnpm cli demo
-
-# Single deterministic frame preview
-pnpm cli preview --state pinwheel --mode hd --theme antigravity
+git clone https://github.com/NikhilDasari6/TARS.git ~/.gemini/config/plugins/tars-theme
 ```
 
-### Install the Antigravity IDE / VS Code Theme & Live Mascot
-```bash
-# Antigravity IDE
-agy --install-extension dist/antigravity-void-gargantua-1.0.0.vsix
+After installing, open **Antigravity → Settings → Appearance → Preset** (or **Plugins → TARS — Antigravity Void**) and click **Apply** on **Antigravity Void** or **Antigravity Void OLED**.
 
-# VS Code
-code --install-extension dist/antigravity-void-gargantua-1.0.0.vsix
+---
+
+## Included Presets & Wallpapers
+
+| Preset | Surfaces | Accents | Wallpapers |
+| :--- | :--- | :--- | :--- |
+| **Antigravity Void** | Cosmic navy-obsidian (`#050914`), card `#0A1224`, sidebar `#070C18` | Electric cyan (`#38BDF8`), indigo (`#818CF8`), mint-cyan code (`#67E8F9`), emerald strings (`#6EE7B7`) | 4K Blue Gargantua Home + dimmed Blue Gargantua Chat + Live Prompt-Bar Mascot |
+| **Antigravity Void OLED** | True OLED black (`#000000`), card `#060C18` | Same Blue Gargantua accents & WCAG AA syntax palette | 4K Blue Gargantua Home + deep OLED Gargantua Chat + Live Prompt-Bar Mascot |
+
+---
+
+## Live Reactive Prompt-Bar Mascot
+
+Powered by Antigravity lifecycle hooks (`hooks.json` + `scripts/set-state.sh`), the pixel monolith perched on top of your prompt bar automatically switches states to match the agent's live work:
+
+| Agent Activity | Lifecycle Hook | Mascot Behavior |
+| :--- | :--- | :--- |
+| New chat / waiting | `SessionStart` | Calm breathing & blinking monolith (`idle.svg`) |
+| Thinking / reading / searching | `PreInvocation` & read tools | Animated pixel `...` thought bubble (`thinking.svg`) |
+| Editing or writing files | `PreToolUse` (`edit*` / `write*`) | Taps pixel keyboard + live code diff monitor (`coding.svg`) |
+| Running commands / tests | `PreToolUse` (`run_command` / shell) | Taps pixel keyboard + `>_` terminal monitor (`terminal.svg`) |
+| Spawning subagents / swarm | `PreToolUse` (`invoke_subagent` / `swarm`) | 3 mini subagent monoliths on laptops + flying pixel packet (`swarm.svg`) |
+| Tool or turn error | `PostToolUse` / `Stop` (`error`) | Rose-red `!!` alert pulse, then settles to idle (`alert.svg`) |
+| Turn complete | `Stop` | Happy emerald `^ ^` + pixel sparkles for 4s, then settles to idle (`celebrate.svg`) |
+
+---
+
+## Repository Structure
+
+```text
+TARS/
+├── plugin.json                        # Antigravity UI plugin manifest
+├── hooks.json                         # Lifecycle hooks syncing mascot state
+├── install.sh / install.ps1           # One-click installers
+├── uninstall.sh                       # Clean uninstaller
+├── scripts/
+│   └── set-state.sh                   # Fast POSIX state switcher (~15ms)
+├── themes/
+│   ├── antigravity-void.json          # Cosmic navy-obsidian preset
+│   └── antigravity-void-oled.json     # Pure OLED black preset
+└── assets/
+    ├── logo.png                       # Monolith plugin emblem
+    ├── gargantua-blue-home.jpg        # 4K Blue Gargantua Home wallpaper
+    ├── gargantua-blue-chat.jpg        # Dimmed Blue Gargantua Chat wallpaper
+    └── states/                        # 7 reactive pixel-art mascot SVGs
+        ├── idle.svg
+        ├── thinking.svg
+        ├── coding.svg
+        ├── terminal.svg
+        ├── swarm.svg
+        ├── celebrate.svg
+        └── alert.svg
 ```
-Then press `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and pick **Antigravity Void (Blue Gargantua)** or **Antigravity Void (OLED Event Horizon)**, and click the 4-slab monolith icon in the Activity Bar to launch the live `LIFT` companion!
+
+## Uninstall
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NikhilDasari6/TARS/main/uninstall.sh | sh
+```

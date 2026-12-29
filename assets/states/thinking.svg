@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -26 864 864" preserveAspectRatio="xMaxYMax meet" shape-rendering="crispEdges">
+  <style>
+    .lift-bob     { animation: liftBob 2.2s steps(2, end) infinite; }
+    .lift-seams   { animation: seamBlink 2.4s ease-in-out infinite; }
+    .lift-eye-blk { animation: eyeBlink 4.8s steps(1, end) infinite; transform-origin: 696px 709px; }
+    @keyframes liftBob   { 0% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
+    @keyframes seamBlink { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+    @keyframes eyeBlink  { 0%, 88%, 95%, 100% { transform: scaleY(1); } 90%, 93% { transform: scaleY(0.2); } }
+
+    .dot-1 { animation: dotPop 1.4s steps(1, end) 0.0s infinite; }
+    .dot-2 { animation: dotPop 1.4s steps(1, end) 0.35s infinite; }
+    .dot-3 { animation: dotPop 1.4s steps(1, end) 0.70s infinite; }
+    .bubble-bob { animation: bubbleFloat 1.6s steps(2, end) infinite; }
+    @keyframes dotPop      { 0%, 24% { opacity: 0.2; } 25%, 100% { opacity: 1; } }
+    @keyframes bubbleFloat { 0% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g class="bubble-bob">
+    <rect x="672" y="654" width="38" height="16" fill="#CBD5E1"/>
+    <rect x="676" y="652" width="30" height="20" fill="#CBD5E1"/>
+    <rect x="680" y="660" width="4" height="4" fill="#0F172A" class="dot-1"/>
+    <rect x="689" y="660" width="4" height="4" fill="#0F172A" class="dot-2"/>
+    <rect x="698" y="660" width="4" height="4" fill="#0F172A" class="dot-3"/>
+    <rect x="696" y="675" width="5" height="5" fill="#CBD5E1"/>
+    <rect x="692" y="683" width="3" height="3" fill="#94A3B8"/>
+  </g>
+  
+    <g>
+      <rect x="676" y="734" width="20" height="2" fill="#38BDF8"/>
+      <rect x="696" y="734" width="20" height="2" fill="#818CF8"/>
+      <rect x="682" y="736" width="14" height="2" fill="#CFFAFE"/>
+      <rect x="696" y="736" width="14" height="2" fill="#E0E7FF"/>
+    </g>
+    <g class="lift-bob">
+      <g class="lift-seams">
+        <rect x="680" y="694" width="4" height="34" fill="#38BDF8"/>
+        <rect x="681" y="696" width="2" height="30" fill="#CFFAFE"/>
+        <rect x="695" y="696" width="2" height="32" fill="#38BDF8" opacity="0.7"/>
+        <rect x="708" y="694" width="4" height="34" fill="#818CF8"/>
+        <rect x="709" y="696" width="2" height="30" fill="#E0E7FF"/>
+      </g>
+      <g class="">
+        <rect x="670" y="690" width="10" height="42" fill="#1E293B"/>
+        <rect x="670" y="690" width="10" height="3" fill="#334155"/>
+        <rect x="670" y="690" width="2" height="42" fill="#334155" opacity="0.6"/>
+        <rect x="678" y="690" width="2" height="42" fill="#0F172A"/>
+        <rect x="672" y="696" width="6" height="2" fill="#0F172A"/>
+        <rect x="672" y="724" width="6" height="2" fill="#0F172A"/>
+      </g>
+      <rect x="684" y="690" width="11" height="42" fill="#1E293B"/>
+      <rect x="684" y="690" width="11" height="3" fill="#334155"/>
+      <rect x="684" y="690" width="2" height="42" fill="#334155" opacity="0.5"/>
+      <rect x="693" y="690" width="2" height="42" fill="#0F172A"/>
+      <rect x="697" y="690" width="11" height="42" fill="#1E293B"/>
+      <rect x="697" y="690" width="11" height="3" fill="#334155"/>
+      <rect x="697" y="690" width="2" height="42" fill="#334155" opacity="0.5"/>
+      <rect x="706" y="690" width="2" height="42" fill="#0F172A"/>
+      <g class="">
+        <rect x="712" y="690" width="10" height="42" fill="#1E293B"/>
+        <rect x="712" y="690" width="10" height="3" fill="#334155"/>
+        <rect x="712" y="690" width="2" height="42" fill="#334155" opacity="0.6"/>
+        <rect x="720" y="690" width="2" height="42" fill="#0F172A"/>
+        <rect x="714" y="696" width="6" height="2" fill="#0F172A"/>
+        <rect x="714" y="724" width="6" height="2" fill="#0F172A"/>
+      </g>
+      <rect x="682" y="700" width="28" height="16" fill="#334155"/>
+      <rect x="684" y="702" width="24" height="12" fill="#080E1C"/>
+      
+      <g class="lift-eye-blk">
+        <rect x="688" y="705" width="4" height="4" fill="#67E8F9"/>
+        <rect x="700" y="705" width="4" height="4" fill="#67E8F9"/>
+      </g>
+      <rect x="693" y="711" width="6" height="2" fill="#67E8F9" opacity="0.8"/>
+    </g>
+</svg>

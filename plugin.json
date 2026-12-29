@@ -1,0 +1,8 @@
+{
+  "name": "tars-theme",
+  "displayName": "TARS — Antigravity Void",
+  "version": "1.0.0",
+  "description": "Cosmic Blue Gargantua & Antigravity Void UI themes (Standard + OLED Event Horizon) with 4K wallpapers and a live reactive 8-bit TARS/LIFT prompt-bar mascot synced to Antigravity's agent lifecycle.",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/NikhilDasari6/TARS"
+}
