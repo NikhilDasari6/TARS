@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="256" height="256" role="img" aria-label="LIFT Antigravity Mascot (alert)" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="ag_antigravity_monolith_slabGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="45%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="ag_antigravity_monolith_ringStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A5F3FC" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <radialGradient id="ag_antigravity_monolith_ringGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <filter id="ag_antigravity_monolith_glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="ag_antigravity_monolith_ledGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <g opacity="0.73">
+         <ellipse cx="120" cy="198" rx="57.0" ry="12.2" fill="url(#ag_antigravity_monolith_ringGlow)" opacity="0.55" />
+         <ellipse cx="120" cy="198" rx="48.3" ry="8.1" fill="none" stroke="url(#ag_antigravity_monolith_ringStroke)" stroke-width="4" filter="url(#ag_antigravity_monolith_glow)" />
+         <ellipse cx="120" cy="198" rx="42.5" ry="6.7" fill="none" stroke="#A5F3FC" stroke-width="1.2" opacity="0.7" />
+       </g>
+  
+  
+  <g filter="url(#ag_antigravity_monolith_glow)">
+            <rect x="82.3" y="69.5" width="8" height="88" rx="4" fill="#38BDF8" opacity="1.00" />
+            <rect x="84.8" y="75.5" width="3" height="76" rx="1.5" fill="#CFFAFE" opacity="1.00" />
+            <rect x="149.8" y="69.5" width="8" height="88" rx="4" fill="#818CF8" opacity="1.00" />
+            <rect x="152.3" y="75.5" width="3" height="76" rx="1.5" fill="#E0E7FF" opacity="1.00" />
+            <rect x="83.3" y="145.9" width="3" height="3" fill="#A5F3FC" opacity="0.85" />
+            <rect x="154.8" y="87.6" width="3" height="3" fill="#A5F3FC" opacity="0.85" />
+          </g>
+  <g transform="translate(66.08 111.49) translate(0.00 0.00) rotate(-19.79) scale(1.000 1.000) translate(0.00 0.00)">
+      <polygon points="-12,-56 -8,-61 16,-61 12,-56" fill="#334155" stroke="#070B16" stroke-width="0.8" />
+      <polygon points="12,-56 16,-61 16,51 12,56" fill="#0F172A" stroke="#070B16" stroke-width="0.8" />
+      <rect x="-12" y="-56" width="24" height="112" rx="1.5" fill="url(#ag_antigravity_monolith_slabGrad)" stroke="#070B16" stroke-width="1.1" />
+      <rect x="-10.5" y="-54.5" width="21" height="2" fill="#64748B" opacity="0.65" />
+      <line x1="-10" y1="-30" x2="10" y2="-30" stroke="#0F172A" stroke-width="1.2" />
+      <line x1="-10" y1="34" x2="10" y2="34" stroke="#0F172A" stroke-width="1.2" />
+      <rect x="-7" y="-46" width="14" height="2.2" fill="#0F172A" />
+             <rect x="-7" y="-41.5" width="14" height="2.2" fill="#0F172A" />
+             <rect x="-7" y="-37" width="14" height="2.2" fill="#0F172A" />
+             <rect x="-7" y="39" width="14" height="2.2" fill="#0F172A" />
+             <rect x="-7" y="43.5" width="14" height="2.2" fill="#0F172A" />
+      <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7.5" font-weight="700" letter-spacing="1.2" fill="#7DD3FC" opacity="0.85" transform="rotate(-90 0 6)">LIFT</text>
+    </g>
+  <g transform="translate(106.46 115.49) translate(0.00 0.00) rotate(-2.00) scale(1.000 1.000) translate(0.00 0.00)">
+      <polygon points="-12,-56 -8,-61 16,-61 12,-56" fill="#334155" stroke="#070B16" stroke-width="0.8" />
+      <polygon points="12,-56 16,-61 16,51 12,56" fill="#0F172A" stroke="#070B16" stroke-width="0.8" />
+      <rect x="-12" y="-56" width="24" height="112" rx="1.5" fill="url(#ag_antigravity_monolith_slabGrad)" stroke="#070B16" stroke-width="1.1" />
+      <rect x="-10.5" y="-54.5" width="21" height="2" fill="#64748B" opacity="0.65" />
+      <line x1="-10" y1="-30" x2="10" y2="-30" stroke="#0F172A" stroke-width="1.2" />
+      <line x1="-10" y1="34" x2="10" y2="34" stroke="#0F172A" stroke-width="1.2" />
+      <rect x="-8" y="-48" width="4" height="4" fill="none" stroke="#64748B" stroke-width="1" opacity="0.45" />
+             <rect x="-8" y="44" width="4" height="4" fill="none" stroke="#64748B" stroke-width="1" opacity="0.45" />
+      
+    </g>
+  <g transform="translate(133.61 115.49) translate(0.00 0.00) rotate(2.00) scale(1.000 1.000) translate(0.00 0.00)">
+      <polygon points="-12,-56 -8,-61 16,-61 12,-56" fill="#334155" stroke="#070B16" stroke-width="0.8" />
+      <polygon points="12,-56 16,-61 16,51 12,56" fill="#0F172A" stroke="#070B16" stroke-width="0.8" />
+      <rect x="-12" y="-56" width="24" height="112" rx="1.5" fill="url(#ag_antigravity_monolith_slabGrad)" stroke="#070B16" stroke-width="1.1" />
+      <rect x="-10.5" y="-54.5" width="21" height="2" fill="#64748B" opacity="0.65" />
+      <line x1="-10" y1="-30" x2="10" y2="-30" stroke="#0F172A" stroke-width="1.2" />
+      <line x1="-10" y1="34" x2="10" y2="34" stroke="#0F172A" stroke-width="1.2" />
+      <rect x="-8" y="-48" width="4" height="4" fill="none" stroke="#64748B" stroke-width="1" opacity="0.45" />
+             <rect x="-8" y="44" width="4" height="4" fill="none" stroke="#64748B" stroke-width="1" opacity="0.45" />
+      
+    </g>
+  <g transform="translate(174.03 111.49) translate(0.00 0.00) rotate(19.79) scale(1.000 1.000) translate(0.00 0.00)">
+      <polygon points="-12,-56 -8,-61 16,-61 12,-56" fill="#334155" stroke="#070B16" stroke-width="0.8" />
+      <polygon points="12,-56 16,-61 16,51 12,56" fill="#0F172A" stroke="#070B16" stroke-width="0.8" />
+      <rect x="-12" y="-56" width="24" height="112" rx="1.5" fill="url(#ag_antigravity_monolith_slabGrad)" stroke="#070B16" stroke-width="1.1" />
+      <rect x="-10.5" y="-54.5" width="21" height="2" fill="#64748B" opacity="0.65" />
+      <line x1="-10" y1="-30" x2="10" y2="-30" stroke="#0F172A" stroke-width="1.2" />
+      <line x1="-10" y1="34" x2="10" y2="34" stroke="#0F172A" stroke-width="1.2" />
+      <rect x="-7" y="-46" width="14" height="2.2" fill="#0F172A" />
+             <rect x="-7" y="-41.5" width="14" height="2.2" fill="#0F172A" />
+             <rect x="-7" y="-37" width="14" height="2.2" fill="#0F172A" />
+             <rect x="-7" y="39" width="14" height="2.2" fill="#0F172A" />
+             <rect x="-7" y="43.5" width="14" height="2.2" fill="#0F172A" />
+      
+    </g>
+  <g transform="translate(120.04 93.49) rotate(0.00)">
+            <rect x="-25.0" y="-12.0" width="50" height="24" rx="2.5" fill="#080E1C" stroke="#334155" stroke-width="1.4" />
+            <g filter="url(#ag_antigravity_monolith_ledGlow)">
+              <rect x="-20.15" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-17.52" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-14.90" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-12.28" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-9.85" y="-7.35" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="-7.22" y="-7.35" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="-4.40" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-1.77" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="0.85" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="3.48" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="5.90" y="-7.35" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="8.53" y="-7.35" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="11.35" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="13.97" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="16.60" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="19.23" y="-7.15" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-20.15" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-17.52" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-14.90" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-12.28" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-9.85" y="-4.15" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="-7.22" y="-4.15" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="-4.40" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-1.77" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="0.85" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="3.48" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="5.90" y="-4.15" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="8.53" y="-4.15" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="11.35" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="13.97" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="16.60" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="19.23" y="-3.95" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-20.15" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-17.73" y="-0.95" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="0.70" /><rect x="-14.90" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-12.28" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-9.85" y="-0.95" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="-7.22" y="-0.95" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="-4.40" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-1.77" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="0.85" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="3.48" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="5.90" y="-0.95" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="8.53" y="-0.95" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="11.35" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="13.97" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="16.40" y="-0.95" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="0.70" /><rect x="19.23" y="-0.75" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-20.15" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-17.52" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-14.90" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-12.28" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-9.65" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-7.03" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-4.40" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-1.77" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="0.85" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="3.48" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="6.10" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="8.72" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="11.35" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="13.97" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="16.60" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="19.23" y="2.45" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-20.15" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-17.52" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-14.90" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-12.28" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-9.85" y="5.45" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="-7.22" y="5.45" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="-4.40" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="-1.77" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="0.85" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="3.48" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="5.90" y="5.45" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="8.53" y="5.45" width="1.32" height="1.90" rx="0.6" fill="#FB7185" opacity="1.00" /><rect x="11.35" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="13.97" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="16.60" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" /><rect x="19.23" y="5.65" width="0.93" height="1.50" fill="#162238" opacity="0.55" />
+            </g>
+          </g>
+  
+  
+</svg>

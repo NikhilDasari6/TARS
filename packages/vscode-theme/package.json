@@ -1,0 +1,107 @@
+{
+  "name": "antigravity-void-gargantua",
+  "displayName": "Antigravity Void — Blue Gargantua & LIFT Mascot",
+  "description": "Cosmic Blue Gargantua & Antigravity Void color themes (Standard + OLED Event Horizon) plus a live TARS x Clawd LIFT mascot sidebar companion for Antigravity IDE and VS Code.",
+  "version": "1.0.0",
+  "publisher": "antigravity-community",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "antigravity",
+    "theme",
+    "dark theme",
+    "gargantua",
+    "interstellar",
+    "tars",
+    "mascot",
+    "blue",
+    "cyan",
+    "oled"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Antigravity Void (Blue Gargantua)",
+        "label": "Antigravity Void (Blue Gargantua)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/antigravity-void-blue-gargantua.json"
+      },
+      {
+        "id": "Antigravity Void (OLED Event Horizon)",
+        "label": "Antigravity Void (OLED Event Horizon)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/antigravity-void-oled.json"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "antigravity-lift",
+          "title": "LIFT Mascot",
+          "icon": "assets/activity-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "antigravity-lift": [
+        {
+          "type": "webview",
+          "id": "antigravity.liftView",
+          "name": "LIFT · Zero-G Monolith"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "antigravityLift.triggerPinwheel",
+        "title": "LIFT: Engage Pinwheel Sprint"
+      },
+      {
+        "command": "antigravityLift.triggerZeroG",
+        "title": "LIFT: Zero-G Reassemble Pulse"
+      },
+      {
+        "command": "antigravityLift.toggleStyle",
+        "title": "LIFT: Toggle Chunky 8-Bit / Hi-Bit Monolith"
+      },
+      {
+        "command": "antigravityLift.openMascot",
+        "title": "LIFT: Focus Mascot Companion"
+      }
+    ],
+    "configuration": {
+      "title": "Antigravity Void & LIFT Mascot",
+      "properties": {
+        "antigravityLift.callsign": {
+          "type": "string",
+          "default": "LIFT",
+          "description": "4-letter TARS-style callsign displayed on the monolith and status bar."
+        },
+        "antigravityLift.renderStyle": {
+          "type": "string",
+          "enum": ["pixel", "monolith"],
+          "default": "pixel",
+          "description": "Visual style for the LIFT mascot companion (Chunky 8-Bit or Hi-Bit Monolith)."
+        },
+        "antigravityLift.humor": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "default": 75,
+          "description": "TARS humor percentage modulating status quips (0-100)."
+        }
+      }
+    }
+  }
+}
